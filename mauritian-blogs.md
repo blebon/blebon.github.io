@@ -5,7 +5,7 @@ permalink: /mauritian-blogs/
 ---
 
 [Faculty of Agriculture, 100 years (1914-2014)         From a College to a School and a Faculty](https://facultyagriculture.blogspot.com/)  
-**[Communication, Influence & Stress Management by Erasmus+ Scholars](https://facultyagriculture.blogspot.com/2026/11/communication-influence-stress.html)**  2026-11-28 09:37:11
+**[Beyond Autopilot: 5 Counter-Intuitive Shifts That Instantly Elevate Your Workplace Communication and Self-Worth](https://facultyagriculture.blogspot.com/2026/11/beyond-autopilot-5-counter-intuitive.html)**  2026-11-30 10:49:28
 
 [Tchombo!](https://tchombo.blogspot.com/)  
 **[Sans roupie stable, tout le reste n'est rien](https://tchombo.blogspot.com/2026/11/sans-monnaie-stable-tout-le-reste-nest.html)**  2026-11-27 23:51:30
