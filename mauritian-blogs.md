@@ -4,11 +4,11 @@ title: Mauritian blogs
 permalink: /mauritian-blogs/
 ---
 
+[Invest & relocate to Mauritius. All you need to know, from the experts](https://relocationmauritius.wordpress.com)  
+**[Every Mauritian company needs a registered office. A secretary is a different question.](https://relocationmauritius.wordpress.com/2026/12/08/registered-office-mauritius-company-and-secretary/)**  2026-12-08 05:00:00
+
 [Faculty of Agriculture, 100 years (1914-2014)         From a College to a School and a Faculty](https://facultyagriculture.blogspot.com/)  
 **[Nanotechnology in Sustainable Agriculture](https://facultyagriculture.blogspot.com/2026/12/html-border-bottom-0.html)**  2026-12-08 04:02:04
-
-[Invest & relocate to Mauritius. All you need to know, from the experts](https://relocationmauritius.wordpress.com)  
-**[How many resident directors does a Mauritius company need? One.](https://relocationmauritius.wordpress.com/2026/12/04/how-many-resident-directors-mauritius-company/)**  2026-12-04 05:00:00
 
 [Tchombo!](https://tchombo.blogspot.com/)  
 **[Sans roupie stable, tout le reste n'est rien](https://tchombo.blogspot.com/2026/11/sans-monnaie-stable-tout-le-reste-nest.html)**  2026-11-30 23:10:22
