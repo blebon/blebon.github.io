@@ -5,7 +5,7 @@ permalink: /mauritian-blogs/
 ---
 
 [Faculty of Agriculture, 100 years (1914-2014)         From a College to a School and a Faculty](https://facultyagriculture.blogspot.com/)  
-**[Faculty of Agriculture End-of-Year 2026 Gathering](https://facultyagriculture.blogspot.com/2026/12/faculty-of-agriculture-end-of-year-2026.html)**  2026-12-09 12:01:24
+**[Celebrating 61 Years of the University of Mauritius: Building on our Legacy, Shaping our Future](https://facultyagriculture.blogspot.com/2026/12/celebrating-61-years-of-university-of.html)**  2026-12-10 07:00:19
 
 [Tchombo!](https://tchombo.blogspot.com/)  
 **[La solitude de ceux qui voient l’architecture derrière le décor](https://tchombo.blogspot.com/2026/12/la-solitude-de-ceux-qui-voient.html)**  2026-12-09 11:03:32
