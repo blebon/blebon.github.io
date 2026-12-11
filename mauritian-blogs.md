@@ -4,6 +4,9 @@ title: Mauritian blogs
 permalink: /mauritian-blogs/
 ---
 
+[Faculty of Agriculture, 100 years (1914-2014)         From a College to a School and a Faculty](https://facultyagriculture.blogspot.com/)  
+**[AI Readiness in Africa - Keynote Lecture by Dr Andrew Dabalen](https://facultyagriculture.blogspot.com/2026/12/ai-readiness-in-africa-keynote-lecture.html)**  2026-12-11 09:40:22
+
 [Invest & relocate to Mauritius. All you need to know, from the experts](https://relocationmauritius.wordpress.com)  
 **[The Investor Occupation Permit in Mauritius: the criteria now written into the Act](https://relocationmauritius.wordpress.com/2026/12/11/investor-occupation-permit-mauritius-criteria-in-the-act/)**  2026-12-11 05:00:00
 
@@ -12,9 +15,6 @@ permalink: /mauritian-blogs/
 
 [No Title](https://vintishgokool.blogspot.com/)  
 **[Believe or not](https://vintishgokool.blogspot.com/2026/12/believe-or-not.html)**  2026-12-10 20:03:26
-
-[Faculty of Agriculture, 100 years (1914-2014)         From a College to a School and a Faculty](https://facultyagriculture.blogspot.com/)  
-**[Celebrating 61 Years of the University of Mauritius: Building on our Legacy, Shaping our Future](https://facultyagriculture.blogspot.com/2026/12/celebrating-61-years-of-university-of.html)**  2026-12-10 07:00:19
 
 [Kozelidir](http://kozelidir.blogspot.com/)  
 **[The Granddaddy of Ponzi Schemes](http://kozelidir.blogspot.com/2026/11/meet-mother-of-all-ponzi-schemes.html)**  2026-11-24 16:11:17
