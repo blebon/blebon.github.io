@@ -4,23 +4,23 @@ title: Mauritian blogs
 permalink: /mauritian-blogs/
 ---
 
-[Faculty of Agriculture, 100 years (1914-2014)         From a College to a School and a Faculty](https://facultyagriculture.blogspot.com/)  
-**[Celebrating 61 Years of the University of Mauritius: Building on our Legacy, Shaping our Future](https://facultyagriculture.blogspot.com/2026/12/celebrating-61-years-of-university-of.html)**  2026-12-10 07:00:19
+[Invest & relocate to Mauritius. All you need to know, from the experts](https://relocationmauritius.wordpress.com)  
+**[The Investor Occupation Permit in Mauritius: the criteria now written into the Act](https://relocationmauritius.wordpress.com/2026/12/11/investor-occupation-permit-mauritius-criteria-in-the-act/)**  2026-12-11 05:00:00
 
 [Tchombo!](https://tchombo.blogspot.com/)  
-**[La solitude de ceux qui voient l’architecture derrière le décor](https://tchombo.blogspot.com/2026/12/la-solitude-de-ceux-qui-voient.html)**  2026-12-09 11:03:32
+**[The Compass and the Map](https://tchombo.blogspot.com/2026/12/the-compass-and-map.html)**  2026-12-11 00:04:25
 
-[Invest & relocate to Mauritius. All you need to know, from the experts](https://relocationmauritius.wordpress.com)  
-**[Every Mauritian company needs a registered office. A secretary is a different question.](https://relocationmauritius.wordpress.com/2026/12/08/registered-office-mauritius-company-and-secretary/)**  2026-12-08 05:00:00
+[No Title](https://vintishgokool.blogspot.com/)  
+**[Believe or not](https://vintishgokool.blogspot.com/2026/12/believe-or-not.html)**  2026-12-10 20:03:26
+
+[Faculty of Agriculture, 100 years (1914-2014)         From a College to a School and a Faculty](https://facultyagriculture.blogspot.com/)  
+**[Celebrating 61 Years of the University of Mauritius: Building on our Legacy, Shaping our Future](https://facultyagriculture.blogspot.com/2026/12/celebrating-61-years-of-university-of.html)**  2026-12-10 07:00:19
 
 [Kozelidir](http://kozelidir.blogspot.com/)  
 **[The Granddaddy of Ponzi Schemes](http://kozelidir.blogspot.com/2026/11/meet-mother-of-all-ponzi-schemes.html)**  2026-11-24 16:11:17
 
 [Parvèz A. C. Dookhy](https://dookhy.blogspot.com/)  
 **[Les conséquences de l’arrêt sur le génocide des rohingyas](https://dookhy.blogspot.com/2026/11/les-consequences-de-larret-sur-le.html)**  2026-11-24 11:01:55
-
-[No Title](https://vintishgokool.blogspot.com/)  
-**[Looks](https://vintishgokool.blogspot.com/2026/11/looks.html)**  2026-11-20 21:05:36
 
 [Le Mauricien - Forum](https://www.lemauricien.com/category/opinions/forum/)  
 **[Du cynisme à la citoyenneté  : Reprendre la parole collective à Maurice](https://www.lemauricien.com/le-mauricien/du-cynisme-a-la-citoyennete-reprendre-la-parole-collective-a-maurice/723131/)**  2026-11-12 11:00:31
