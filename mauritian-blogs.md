@@ -5,7 +5,7 @@ permalink: /mauritian-blogs/
 ---
 
 [Faculty of Agriculture, 100 years (1914-2014)         From a College to a School and a Faculty](https://facultyagriculture.blogspot.com/)  
-**[AI Readiness in Africa - Keynote Lecture by Dr Andrew Dabalen](https://facultyagriculture.blogspot.com/2026/12/ai-readiness-in-africa-keynote-lecture.html)**  2026-12-11 09:40:22
+**[AI Readiness in Africa - Keynote Lecture by Dr Andrew Dabalen](https://facultyagriculture.blogspot.com/2026/12/ai-readiness-in-africa-keynote-lecture.html)**  2026-12-12 06:40:58
 
 [Invest & relocate to Mauritius. All you need to know, from the experts](https://relocationmauritius.wordpress.com)  
 **[The Investor Occupation Permit in Mauritius: the criteria now written into the Act](https://relocationmauritius.wordpress.com/2026/12/11/investor-occupation-permit-mauritius-criteria-in-the-act/)**  2026-12-11 05:00:00
