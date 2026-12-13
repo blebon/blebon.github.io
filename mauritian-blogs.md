@@ -4,8 +4,14 @@ title: Mauritian blogs
 permalink: /mauritian-blogs/
 ---
 
+[David and Jennilyn](https://davidandjennilyn.com)  
+**[The Nutcracker Party](https://davidandjennilyn.com/2026/12/12/the-nutcracker-party/)**  2026-12-12 19:50:24
+
 [Faculty of Agriculture, 100 years (1914-2014)         From a College to a School and a Faculty](https://facultyagriculture.blogspot.com/)  
 **[AI Readiness in Africa - Keynote Lecture by Dr Andrew Dabalen](https://facultyagriculture.blogspot.com/2026/12/ai-readiness-in-africa-keynote-lecture.html)**  2026-12-12 06:40:58
+
+[Mike Sinnott's World](https://msinnott.net)  
+**[MAYDAY Incident](https://msinnott.net/2026/12/12/maday-incident/)**  2026-12-12 05:31:44
 
 [Invest & relocate to Mauritius. All you need to know, from the experts](https://relocationmauritius.wordpress.com)  
 **[The Investor Occupation Permit in Mauritius: the criteria now written into the Act](https://relocationmauritius.wordpress.com/2026/12/11/investor-occupation-permit-mauritius-criteria-in-the-act/)**  2026-12-11 05:00:00
@@ -24,12 +30,6 @@ permalink: /mauritian-blogs/
 
 [Le Mauricien - Forum](https://www.lemauricien.com/category/opinions/forum/)  
 **[Du cynisme à la citoyenneté  : Reprendre la parole collective à Maurice](https://www.lemauricien.com/le-mauricien/du-cynisme-a-la-citoyennete-reprendre-la-parole-collective-a-maurice/723131/)**  2026-11-12 11:00:31
-
-[David and Jennilyn](https://davidandjennilyn.com)  
-**[Oliver & Lovegood Company](https://davidandjennilyn.com/2026/11/09/oliver-lovegood-company/)**  2026-11-10 06:28:55
-
-[Mike Sinnott's World](https://msinnott.net)  
-**[Enslavement Register](https://msinnott.net/2026/11/05/enslavement-register/)**  2026-11-05 09:00:24
 
 [Dr Zoom](https://zoomdr.blogspot.com/)  
 **[How to return big cities to pedestrians](https://zoomdr.blogspot.com/2026/10/how-to-return-big-cities-to-pedestrians.html)**  2026-10-31 11:58:32
