@@ -4,20 +4,20 @@ title: Mauritian blogs
 permalink: /mauritian-blogs/
 ---
 
-[David and Jennilyn](https://davidandjennilyn.com)  
-**[The Nutcracker Party](https://davidandjennilyn.com/2026/12/12/the-nutcracker-party/)**  2026-12-12 19:50:24
+[Tchombo!](https://tchombo.blogspot.com/)  
+**[Fourchette obligatoire, la politesse comme marqueur social imposé](https://tchombo.blogspot.com/2026/12/fourchette-obligatoire-la-politesse.html)**  2026-12-13 08:28:13
 
 [Faculty of Agriculture, 100 years (1914-2014)         From a College to a School and a Faculty](https://facultyagriculture.blogspot.com/)  
-**[AI Readiness in Africa - Keynote Lecture by Dr Andrew Dabalen](https://facultyagriculture.blogspot.com/2026/12/ai-readiness-in-africa-keynote-lecture.html)**  2026-12-12 06:40:58
+**[AI Readiness in Africa - Keynote Lecture by Dr Andrew Dabalen, World Bank Chief Economist for Africa](https://facultyagriculture.blogspot.com/2026/12/ai-readiness-in-africa-keynote-lecture.html)**  2026-12-13 08:04:01
+
+[David and Jennilyn](https://davidandjennilyn.com)  
+**[The Nutcracker Party](https://davidandjennilyn.com/2026/12/12/the-nutcracker-party/)**  2026-12-12 19:50:24
 
 [Mike Sinnott's World](https://msinnott.net)  
 **[MAYDAY Incident](https://msinnott.net/2026/12/12/maday-incident/)**  2026-12-12 05:31:44
 
 [Invest & relocate to Mauritius. All you need to know, from the experts](https://relocationmauritius.wordpress.com)  
 **[The Investor Occupation Permit in Mauritius: the criteria now written into the Act](https://relocationmauritius.wordpress.com/2026/12/11/investor-occupation-permit-mauritius-criteria-in-the-act/)**  2026-12-11 05:00:00
-
-[Tchombo!](https://tchombo.blogspot.com/)  
-**[The Compass and the Map](https://tchombo.blogspot.com/2026/12/the-compass-and-map.html)**  2026-12-11 00:04:25
 
 [No Title](https://vintishgokool.blogspot.com/)  
 **[Believe or not](https://vintishgokool.blogspot.com/2026/12/believe-or-not.html)**  2026-12-10 20:03:26
