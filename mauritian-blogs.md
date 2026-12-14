@@ -4,6 +4,12 @@ title: Mauritian blogs
 permalink: /mauritian-blogs/
 ---
 
+[No Title](https://vintishgokool.blogspot.com/)  
+**[Family](https://vintishgokool.blogspot.com/2026/12/family.html)**  2026-12-13 19:54:33
+
+[Dr Zoom](https://zoomdr.blogspot.com/)  
+**[The Return of the Asian Centre: Reclaiming Centuries of Global Dominance](https://zoomdr.blogspot.com/2026/12/the-return-of-asian-centre-reclaiming.html)**  2026-12-13 18:12:31
+
 [Tchombo!](https://tchombo.blogspot.com/)  
 **[Fourchette obligatoire, la politesse comme marqueur social imposé](https://tchombo.blogspot.com/2026/12/fourchette-obligatoire-la-politesse.html)**  2026-12-13 08:28:13
 
@@ -19,9 +25,6 @@ permalink: /mauritian-blogs/
 [Invest & relocate to Mauritius. All you need to know, from the experts](https://relocationmauritius.wordpress.com)  
 **[The Investor Occupation Permit in Mauritius: the criteria now written into the Act](https://relocationmauritius.wordpress.com/2026/12/11/investor-occupation-permit-mauritius-criteria-in-the-act/)**  2026-12-11 05:00:00
 
-[No Title](https://vintishgokool.blogspot.com/)  
-**[Believe or not](https://vintishgokool.blogspot.com/2026/12/believe-or-not.html)**  2026-12-10 20:03:26
-
 [Kozelidir](http://kozelidir.blogspot.com/)  
 **[The Granddaddy of Ponzi Schemes](http://kozelidir.blogspot.com/2026/11/meet-mother-of-all-ponzi-schemes.html)**  2026-11-24 16:11:17
 
@@ -30,9 +33,6 @@ permalink: /mauritian-blogs/
 
 [Le Mauricien - Forum](https://www.lemauricien.com/category/opinions/forum/)  
 **[Du cynisme à la citoyenneté  : Reprendre la parole collective à Maurice](https://www.lemauricien.com/le-mauricien/du-cynisme-a-la-citoyennete-reprendre-la-parole-collective-a-maurice/723131/)**  2026-11-12 11:00:31
-
-[Dr Zoom](https://zoomdr.blogspot.com/)  
-**[How to return big cities to pedestrians](https://zoomdr.blogspot.com/2026/10/how-to-return-big-cities-to-pedestrians.html)**  2026-10-31 11:58:32
 
 [Leclézio](https://lleclezio.blogspot.com/)  
 **[Une Vision—Redécouvrir DIEU : Pourquoi ?](https://lleclezio.blogspot.com/2026/10/une-visionredecouvrir-dieu-pourquoi.html)**  2026-10-24 11:34:39
