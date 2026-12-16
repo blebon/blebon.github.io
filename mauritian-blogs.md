@@ -4,6 +4,9 @@ title: Mauritian blogs
 permalink: /mauritian-blogs/
 ---
 
+[Faculty of Agriculture, 100 years (1914-2014)         From a College to a School and a Faculty](https://facultyagriculture.blogspot.com/)  
+**[Courtesy Visit to Prof S.Bhoojedhur former Head of School of Agriculture, University of Mauritius](https://facultyagriculture.blogspot.com/2026/12/courtesy-visit-to-prof-sboojeedhur.html)**  2026-12-16 04:40:43
+
 [No Title](https://vintishgokool.blogspot.com/)  
 **[Family](https://vintishgokool.blogspot.com/2026/12/family.html)**  2026-12-13 19:54:33
 
@@ -12,9 +15,6 @@ permalink: /mauritian-blogs/
 
 [Tchombo!](https://tchombo.blogspot.com/)  
 **[Fourchette obligatoire, la politesse comme marqueur social imposé](https://tchombo.blogspot.com/2026/12/fourchette-obligatoire-la-politesse.html)**  2026-12-13 08:28:13
-
-[Faculty of Agriculture, 100 years (1914-2014)         From a College to a School and a Faculty](https://facultyagriculture.blogspot.com/)  
-**[AI Readiness in Africa - Keynote Lecture by Dr Andrew Dabalen, World Bank Chief Economist for Africa](https://facultyagriculture.blogspot.com/2026/12/ai-readiness-in-africa-keynote-lecture.html)**  2026-12-13 08:04:01
 
 [David and Jennilyn](https://davidandjennilyn.com)  
 **[The Nutcracker Party](https://davidandjennilyn.com/2026/12/12/the-nutcracker-party/)**  2026-12-12 19:50:24
