@@ -5,7 +5,10 @@ permalink: /mauritian-blogs/
 ---
 
 [Faculty of Agriculture, 100 years (1914-2014)         From a College to a School and a Faculty](https://facultyagriculture.blogspot.com/)  
-**[Courtesy Visit to Prof S.Bhoojedhur former Head of School of Agriculture, University of Mauritius](https://facultyagriculture.blogspot.com/2026/12/courtesy-visit-to-prof-sboojeedhur.html)**  2026-12-16 04:40:43
+**[Courtesy Visit to Prof S.Bhoojedhur former Head of School of Agriculture, University of Mauritius](https://facultyagriculture.blogspot.com/2026/12/courtesy-visit-to-prof-sboojeedhur.html)**  2026-12-16 08:12:07
+
+[Kozelidir](http://kozelidir.blogspot.com/)  
+**[Anu Demoli En Lot Argiman Debil Dan Deba BRP](http://kozelidir.blogspot.com/2026/12/anu-demoli-en-lot-argiman-debil-dan.html)**  2026-12-16 07:39:35
 
 [No Title](https://vintishgokool.blogspot.com/)  
 **[Family](https://vintishgokool.blogspot.com/2026/12/family.html)**  2026-12-13 19:54:33
@@ -24,9 +27,6 @@ permalink: /mauritian-blogs/
 
 [Invest & relocate to Mauritius. All you need to know, from the experts](https://relocationmauritius.wordpress.com)  
 **[The Investor Occupation Permit in Mauritius: the criteria now written into the Act](https://relocationmauritius.wordpress.com/2026/12/11/investor-occupation-permit-mauritius-criteria-in-the-act/)**  2026-12-11 05:00:00
-
-[Kozelidir](http://kozelidir.blogspot.com/)  
-**[The Granddaddy of Ponzi Schemes](http://kozelidir.blogspot.com/2026/11/meet-mother-of-all-ponzi-schemes.html)**  2026-11-24 16:11:17
 
 [Parvèz A. C. Dookhy](https://dookhy.blogspot.com/)  
 **[Les conséquences de l’arrêt sur le génocide des rohingyas](https://dookhy.blogspot.com/2026/11/les-consequences-de-larret-sur-le.html)**  2026-11-24 11:01:55
