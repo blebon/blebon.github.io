@@ -4,6 +4,12 @@ title: Mauritian blogs
 permalink: /mauritian-blogs/
 ---
 
+[Invest & relocate to Mauritius. All you need to know, from the experts](https://relocationmauritius.wordpress.com)  
+**[Data protection in Mauritius: register as a controller, and name an officer from 1 January 2027](https://relocationmauritius.wordpress.com/2026/12/18/data-protection-mauritius-register-controller-name-officer-2027/)**  2026-12-18 05:00:00
+
+[meeraappadoo.wordpress.com](https://meeraappadoo.wordpress.com)  
+**[Convenience before – Nuisance after! 🇲🇺](https://meeraappadoo.wordpress.com/2026/12/17/convenience-before-nuisance-after-%f0%9f%87%b2%f0%9f%87%ba/)**  2026-12-17 12:10:32
+
 [Faculty of Agriculture, 100 years (1914-2014)         From a College to a School and a Faculty](https://facultyagriculture.blogspot.com/)  
 **[Courtesy Visit to Prof S.Bhoojedhur former Head of School of Agriculture, University of Mauritius](https://facultyagriculture.blogspot.com/2026/12/courtesy-visit-to-prof-sboojeedhur.html)**  2026-12-16 08:12:07
 
@@ -25,9 +31,6 @@ permalink: /mauritian-blogs/
 [Mike Sinnott's World](https://msinnott.net)  
 **[MAYDAY Incident](https://msinnott.net/2026/12/12/maday-incident/)**  2026-12-12 05:31:44
 
-[Invest & relocate to Mauritius. All you need to know, from the experts](https://relocationmauritius.wordpress.com)  
-**[The Investor Occupation Permit in Mauritius: the criteria now written into the Act](https://relocationmauritius.wordpress.com/2026/12/11/investor-occupation-permit-mauritius-criteria-in-the-act/)**  2026-12-11 05:00:00
-
 [Parvèz A. C. Dookhy](https://dookhy.blogspot.com/)  
 **[Les conséquences de l’arrêt sur le génocide des rohingyas](https://dookhy.blogspot.com/2026/11/les-consequences-de-larret-sur-le.html)**  2026-11-24 11:01:55
 
@@ -39,9 +42,6 @@ permalink: /mauritian-blogs/
 
 [Vaidehi](http://ghoorunneha.blogspot.com/)  
 **[Yummy Briani recipe](http://ghoorunneha.blogspot.com/2026/10/yummy-briani-recipe.html)**  2026-10-23 07:40:16
-
-[meeraappadoo.wordpress.com](https://meeraappadoo.wordpress.com)  
-**[Curepipe Stray dogs: A peaceful coexistence](https://meeraappadoo.wordpress.com/2026/10/18/curepipe-stray-dogs-a-peaceful-coexistence/)**  2026-10-18 00:29:15
 
 [Shruti Cultural Group](https://shruticulturalgroup.blogspot.com/)  
 **[New privacy settings for Search services and Google Play](https://shruticulturalgroup.blogspot.com/2026/10/new-privacy-settings-for-search.html)**  2026-10-08 07:05:35
