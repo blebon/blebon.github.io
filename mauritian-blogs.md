@@ -4,6 +4,9 @@ title: Mauritian blogs
 permalink: /mauritian-blogs/
 ---
 
+[21st Century Teaching and Learning with Technology](http://vcilt.blogspot.com/)  
+**[Courtesy of Prof Senteni - Closure of CILL](http://vcilt.blogspot.com/2026/12/courtesy-of-prof-senteni-closure-of-cill.html)**  2026-12-18 18:53:49
+
 [Invest & relocate to Mauritius. All you need to know, from the experts](https://relocationmauritius.wordpress.com)  
 **[Data protection in Mauritius: register as a controller, and name an officer from 1 January 2027](https://relocationmauritius.wordpress.com/2026/12/18/data-protection-mauritius-register-controller-name-officer-2027/)**  2026-12-18 05:00:00
 
@@ -78,9 +81,6 @@ permalink: /mauritian-blogs/
 
 [priscimon.com](https://priscimon.com/blog)  
 **[Plans do not survive breakfast](https://priscimon.com/blog/2026/05/16/plans-do-not-survive-breakfast/)**  2026-05-16 18:08:35
-
-[21st Century Teaching and Learning with Technology](http://vcilt.blogspot.com/)  
-**[From Practice to Policy: Rethinking Micro-Credentials in Higher Education](http://vcilt.blogspot.com/2026/04/from-practice-to-policy-rethinking.html)**  2026-04-21 06:06:05
 
 [Ask the Baker](https://nashbakery.blogspot.com/)  
 **[DUBAI CHOCOLATE STYLE BARFI](https://nashbakery.blogspot.com/2025/07/dubai-chocolate-style-barfi.html)**  2026-04-11 10:53:39
