@@ -4,6 +4,9 @@ title: Mauritian blogs
 permalink: /mauritian-blogs/
 ---
 
+[Little Anantasin](https://littleanantasin.wordpress.com)  
+**[Dressage School, Avoca Park, Emerald](https://littleanantasin.wordpress.com/2026/12/20/dressage-school-avoca-park-emerald/)**  2026-12-20 04:42:10
+
 [21st Century Teaching and Learning with Technology](http://vcilt.blogspot.com/)  
 **[Courtesy of Prof Senteni - Closure of CILL](http://vcilt.blogspot.com/2026/12/courtesy-of-prof-senteni-closure-of-cill.html)**  2026-12-18 18:53:49
 
@@ -51,9 +54,6 @@ permalink: /mauritian-blogs/
 
 [Rodrigues via Mauritius](https://insel-rodrigues.blogspot.com/)  
 **[Christina Thümer-Rohr im Video von Jonas Englert:  Am Thema bleiben von Anfang bis Ende](https://insel-rodrigues.blogspot.com/2026/09/christina-thumer-rohr-im-video-von.html)**  2026-09-27 15:53:31
-
-[Little Anantasin](https://littleanantasin.wordpress.com)  
-**[Far North Queensland](https://littleanantasin.wordpress.com/2026/09/26/far-north-queensland/)**  2026-09-26 05:17:34
 
 [Rowy's Life In Flic-En-Flac](https://flicenflac.blogspot.com/)  
 **[She Is Coming!](https://flicenflac.blogspot.com/2026/09/she-is-coming.html)**  2026-09-18 21:15:40
