@@ -4,11 +4,17 @@ title: Mauritian blogs
 permalink: /mauritian-blogs/
 ---
 
+[Tchombo!](https://tchombo.blogspot.com/)  
+**[Prof de français : madame ou monsieur Je-sais-tout ?](https://tchombo.blogspot.com/2026/12/prof-de-francais-madame-ou-monsieur-je.html)**  2026-12-20 22:10:50
+
 [Little Anantasin](https://littleanantasin.wordpress.com)  
 **[Dressage School, Avoca Park, Emerald](https://littleanantasin.wordpress.com/2026/12/20/dressage-school-avoca-park-emerald/)**  2026-12-20 04:42:10
 
 [21st Century Teaching and Learning with Technology](http://vcilt.blogspot.com/)  
 **[Courtesy of Prof Senteni - Closure of CILL](http://vcilt.blogspot.com/2026/12/courtesy-of-prof-senteni-closure-of-cill.html)**  2026-12-18 18:53:49
+
+[Le Mauricien - Forum](https://www.lemauricien.com/category/opinions/forum/)  
+**[PERSPECTIVES ON AND SPIN-OFFS FROM THE GREAT EXPERIMENT (1834)  : Mapping the Indentured Diaspora  across the British Empire](https://www.lemauricien.com/le-mauricien/perspectives-on-and-spin-offs-from-the-great-experiment-1834-mapping-the-indentured-diaspora-across-the-british-empire/726012/)**  2026-12-18 11:30:11
 
 [Invest & relocate to Mauritius. All you need to know, from the experts](https://relocationmauritius.wordpress.com)  
 **[Data protection in Mauritius: register as a controller, and name an officer from 1 January 2027](https://relocationmauritius.wordpress.com/2026/12/18/data-protection-mauritius-register-controller-name-officer-2027/)**  2026-12-18 05:00:00
@@ -28,9 +34,6 @@ permalink: /mauritian-blogs/
 [Dr Zoom](https://zoomdr.blogspot.com/)  
 **[The Return of the Asian Centre: Reclaiming Centuries of Global Dominance](https://zoomdr.blogspot.com/2026/12/the-return-of-asian-centre-reclaiming.html)**  2026-12-13 18:12:31
 
-[Tchombo!](https://tchombo.blogspot.com/)  
-**[Fourchette obligatoire, la politesse comme marqueur social imposé](https://tchombo.blogspot.com/2026/12/fourchette-obligatoire-la-politesse.html)**  2026-12-13 08:28:13
-
 [David and Jennilyn](https://davidandjennilyn.com)  
 **[The Nutcracker Party](https://davidandjennilyn.com/2026/12/12/the-nutcracker-party/)**  2026-12-12 19:50:24
 
@@ -39,9 +42,6 @@ permalink: /mauritian-blogs/
 
 [Parvèz A. C. Dookhy](https://dookhy.blogspot.com/)  
 **[Les conséquences de l’arrêt sur le génocide des rohingyas](https://dookhy.blogspot.com/2026/11/les-consequences-de-larret-sur-le.html)**  2026-11-24 11:01:55
-
-[Le Mauricien - Forum](https://www.lemauricien.com/category/opinions/forum/)  
-**[Du cynisme à la citoyenneté  : Reprendre la parole collective à Maurice](https://www.lemauricien.com/le-mauricien/du-cynisme-a-la-citoyennete-reprendre-la-parole-collective-a-maurice/723131/)**  2026-11-12 11:00:31
 
 [Leclézio](https://lleclezio.blogspot.com/)  
 **[Une Vision—Redécouvrir DIEU : Pourquoi ?](https://lleclezio.blogspot.com/2026/10/une-visionredecouvrir-dieu-pourquoi.html)**  2026-10-24 11:34:39
