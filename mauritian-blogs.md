@@ -5,16 +5,19 @@ permalink: /mauritian-blogs/
 ---
 
 [Tchombo!](https://tchombo.blogspot.com/)  
-**[Prof de français : madame ou monsieur Je-sais-tout ?](https://tchombo.blogspot.com/2026/12/prof-de-francais-madame-ou-monsieur-je.html)**  2026-12-20 22:10:50
+**[Slow down, but do not stall](https://tchombo.blogspot.com/2026/12/slow-down-but-do-not-stall.html)**  2026-12-21 22:18:59
+
+[Kozelidir](http://kozelidir.blogspot.com/)  
+**[Three Ways 50-Year-Old Electoral Results Remain Relevant](http://kozelidir.blogspot.com/2026/12/three-ways-50-year-old-electoral.html)**  2026-12-21 15:58:33
+
+[Le Mauricien - Forum](https://www.lemauricien.com/category/opinions/forum/)  
+**[A Century of Sacrifice, A Legacy for the Future: Remembering Swami Shraddhanand](https://www.lemauricien.com/le-mauricien/a-century-of-sacrifice-a-legacy-for-the-future-remembering-swami-shraddhanand/726335/)**  2026-12-21 11:49:44
 
 [Little Anantasin](https://littleanantasin.wordpress.com)  
 **[Dressage School, Avoca Park, Emerald](https://littleanantasin.wordpress.com/2026/12/20/dressage-school-avoca-park-emerald/)**  2026-12-20 04:42:10
 
 [21st Century Teaching and Learning with Technology](http://vcilt.blogspot.com/)  
 **[Courtesy of Prof Senteni - Closure of CILL](http://vcilt.blogspot.com/2026/12/courtesy-of-prof-senteni-closure-of-cill.html)**  2026-12-18 18:53:49
-
-[Le Mauricien - Forum](https://www.lemauricien.com/category/opinions/forum/)  
-**[PERSPECTIVES ON AND SPIN-OFFS FROM THE GREAT EXPERIMENT (1834)  : Mapping the Indentured Diaspora  across the British Empire](https://www.lemauricien.com/le-mauricien/perspectives-on-and-spin-offs-from-the-great-experiment-1834-mapping-the-indentured-diaspora-across-the-british-empire/726012/)**  2026-12-18 11:30:11
 
 [Invest & relocate to Mauritius. All you need to know, from the experts](https://relocationmauritius.wordpress.com)  
 **[Data protection in Mauritius: register as a controller, and name an officer from 1 January 2027](https://relocationmauritius.wordpress.com/2026/12/18/data-protection-mauritius-register-controller-name-officer-2027/)**  2026-12-18 05:00:00
@@ -24,9 +27,6 @@ permalink: /mauritian-blogs/
 
 [Faculty of Agriculture, 100 years (1914-2014)         From a College to a School and a Faculty](https://facultyagriculture.blogspot.com/)  
 **[Courtesy Visit to Prof S.Bhoojedhur former Head of School of Agriculture, University of Mauritius](https://facultyagriculture.blogspot.com/2026/12/courtesy-visit-to-prof-sboojeedhur.html)**  2026-12-16 08:12:07
-
-[Kozelidir](http://kozelidir.blogspot.com/)  
-**[Anu Demoli En Lot Argiman Debil Dan Deba BRP](http://kozelidir.blogspot.com/2026/12/anu-demoli-en-lot-argiman-debil-dan.html)**  2026-12-16 07:39:35
 
 [No Title](https://vintishgokool.blogspot.com/)  
 **[Family](https://vintishgokool.blogspot.com/2026/12/family.html)**  2026-12-13 19:54:33
