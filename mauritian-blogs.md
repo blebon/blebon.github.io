@@ -4,11 +4,11 @@ title: Mauritian blogs
 permalink: /mauritian-blogs/
 ---
 
+[Tchombo!](https://tchombo.blogspot.com/)  
+**[La boussole et la carte : pourquoi nos sociétés confondent le constat et le cap](https://tchombo.blogspot.com/2026/12/la-boussole-et-la-carte-pourquoi-nos.html)**  2026-12-23 13:15:00
+
 [No Title](https://vintishgokool.blogspot.com/)  
 **[The sorrow : A ghost of sorrow](https://vintishgokool.blogspot.com/2026/12/the-sorrow-ghost-of-sorrow.html)**  2026-12-23 06:46:28
-
-[Tchombo!](https://tchombo.blogspot.com/)  
-**[Slow down, but do not stall](https://tchombo.blogspot.com/2026/12/slow-down-but-do-not-stall.html)**  2026-12-21 22:18:59
 
 [Kozelidir](http://kozelidir.blogspot.com/)  
 **[Three Ways 50-Year-Old Electoral Results Remain Relevant](http://kozelidir.blogspot.com/2026/12/three-ways-50-year-old-electoral.html)**  2026-12-21 15:58:33
