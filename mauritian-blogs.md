@@ -4,6 +4,9 @@ title: Mauritian blogs
 permalink: /mauritian-blogs/
 ---
 
+[Invest & relocate to Mauritius. All you need to know, from the experts](https://relocationmauritius.wordpress.com)  
+**[Insurance premium tax in Mauritius: 5 per cent from 1 January 2027](https://relocationmauritius.wordpress.com/2026/12/24/insurance-premium-tax-mauritius-2027/)**  2026-12-24 05:00:00
+
 [Tchombo!](https://tchombo.blogspot.com/)  
 **[La boussole et la carte : pourquoi nos sociétés confondent le constat et le cap](https://tchombo.blogspot.com/2026/12/la-boussole-et-la-carte-pourquoi-nos.html)**  2026-12-23 13:15:00
 
@@ -21,9 +24,6 @@ permalink: /mauritian-blogs/
 
 [21st Century Teaching and Learning with Technology](http://vcilt.blogspot.com/)  
 **[Courtesy of Prof Senteni - Closure of CILL](http://vcilt.blogspot.com/2026/12/courtesy-of-prof-senteni-closure-of-cill.html)**  2026-12-18 18:53:49
-
-[Invest & relocate to Mauritius. All you need to know, from the experts](https://relocationmauritius.wordpress.com)  
-**[Data protection in Mauritius: register as a controller, and name an officer from 1 January 2027](https://relocationmauritius.wordpress.com/2026/12/18/data-protection-mauritius-register-controller-name-officer-2027/)**  2026-12-18 05:00:00
 
 [meeraappadoo.wordpress.com](https://meeraappadoo.wordpress.com)  
 **[Convenience before – Nuisance after! 🇲🇺](https://meeraappadoo.wordpress.com/2026/12/17/convenience-before-nuisance-after-%f0%9f%87%b2%f0%9f%87%ba/)**  2026-12-17 12:10:32
