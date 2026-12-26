@@ -4,6 +4,9 @@ title: Mauritian blogs
 permalink: /mauritian-blogs/
 ---
 
+[Kozelidir](http://kozelidir.blogspot.com/)  
+**[2026 Ti En Lane Ek Buku Evenman Inportan Pu Ptr](http://kozelidir.blogspot.com/2026/12/2026-ti-en-lane-ek-buku-evenman.html)**  2026-12-26 06:42:30
+
 [Invest & relocate to Mauritius. All you need to know, from the experts](https://relocationmauritius.wordpress.com)  
 **[Insurance premium tax in Mauritius: 5 per cent from 1 January 2027](https://relocationmauritius.wordpress.com/2026/12/24/insurance-premium-tax-mauritius-2027/)**  2026-12-24 05:00:00
 
@@ -12,9 +15,6 @@ permalink: /mauritian-blogs/
 
 [No Title](https://vintishgokool.blogspot.com/)  
 **[The sorrow : A ghost of sorrow](https://vintishgokool.blogspot.com/2026/12/the-sorrow-ghost-of-sorrow.html)**  2026-12-23 06:46:28
-
-[Kozelidir](http://kozelidir.blogspot.com/)  
-**[Three Ways 50-Year-Old Electoral Results Remain Relevant](http://kozelidir.blogspot.com/2026/12/three-ways-50-year-old-electoral.html)**  2026-12-21 15:58:33
 
 [Le Mauricien - Forum](https://www.lemauricien.com/category/opinions/forum/)  
 **[A Century of Sacrifice, A Legacy for the Future: Remembering Swami Shraddhanand](https://www.lemauricien.com/le-mauricien/a-century-of-sacrifice-a-legacy-for-the-future-remembering-swami-shraddhanand/726335/)**  2026-12-21 11:49:44
