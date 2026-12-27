@@ -4,14 +4,14 @@ title: Mauritian blogs
 permalink: /mauritian-blogs/
 ---
 
+[Tchombo!](https://tchombo.blogspot.com/)  
+**[The Hidden Tax We All Pay](https://tchombo.blogspot.com/2026/12/the-hidden-tax-we-all-pay.html)**  2026-12-26 16:08:40
+
 [Kozelidir](http://kozelidir.blogspot.com/)  
 **[2026 Ti En Lane Ek Buku Evenman Inportan Pu Ptr](http://kozelidir.blogspot.com/2026/12/2026-ti-en-lane-ek-buku-evenman.html)**  2026-12-26 06:42:30
 
 [Invest & relocate to Mauritius. All you need to know, from the experts](https://relocationmauritius.wordpress.com)  
 **[Insurance premium tax in Mauritius: 5 per cent from 1 January 2027](https://relocationmauritius.wordpress.com/2026/12/24/insurance-premium-tax-mauritius-2027/)**  2026-12-24 05:00:00
-
-[Tchombo!](https://tchombo.blogspot.com/)  
-**[La boussole et la carte : pourquoi nos sociétés confondent le constat et le cap](https://tchombo.blogspot.com/2026/12/la-boussole-et-la-carte-pourquoi-nos.html)**  2026-12-23 13:15:00
 
 [No Title](https://vintishgokool.blogspot.com/)  
 **[The sorrow : A ghost of sorrow](https://vintishgokool.blogspot.com/2026/12/the-sorrow-ghost-of-sorrow.html)**  2026-12-23 06:46:28
