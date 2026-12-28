@@ -4,6 +4,9 @@ title: Mauritian blogs
 permalink: /mauritian-blogs/
 ---
 
+[No Title](https://vintishgokool.blogspot.com/)  
+**[Nobody knows Nobody](https://vintishgokool.blogspot.com/2026/12/nobody-knows-nobody.html)**  2026-12-27 19:51:16
+
 [Tchombo!](https://tchombo.blogspot.com/)  
 **[The Hidden Tax We All Pay](https://tchombo.blogspot.com/2026/12/the-hidden-tax-we-all-pay.html)**  2026-12-26 16:08:40
 
@@ -12,9 +15,6 @@ permalink: /mauritian-blogs/
 
 [Invest & relocate to Mauritius. All you need to know, from the experts](https://relocationmauritius.wordpress.com)  
 **[Insurance premium tax in Mauritius: 5 per cent from 1 January 2027](https://relocationmauritius.wordpress.com/2026/12/24/insurance-premium-tax-mauritius-2027/)**  2026-12-24 05:00:00
-
-[No Title](https://vintishgokool.blogspot.com/)  
-**[The sorrow : A ghost of sorrow](https://vintishgokool.blogspot.com/2026/12/the-sorrow-ghost-of-sorrow.html)**  2026-12-23 06:46:28
 
 [Le Mauricien - Forum](https://www.lemauricien.com/category/opinions/forum/)  
 **[A Century of Sacrifice, A Legacy for the Future: Remembering Swami Shraddhanand](https://www.lemauricien.com/le-mauricien/a-century-of-sacrifice-a-legacy-for-the-future-remembering-swami-shraddhanand/726335/)**  2026-12-21 11:49:44
