@@ -4,17 +4,17 @@ title: Mauritian blogs
 permalink: /mauritian-blogs/
 ---
 
+[Invest & relocate to Mauritius. All you need to know, from the experts](https://relocationmauritius.wordpress.com)  
+**[The Registrar annual registration fee is due by 20 January](https://relocationmauritius.wordpress.com/2026/12/30/registrar-annual-registration-fee-mauritius-20-january/)**  2026-12-30 05:00:00
+
+[Tchombo!](https://tchombo.blogspot.com/)  
+**[Stress : cessons de le faire payer aux autres](https://tchombo.blogspot.com/2026/12/stress-cessons-de-le-faire-payer-aux.html)**  2026-12-29 23:21:08
+
 [No Title](https://vintishgokool.blogspot.com/)  
 **[Nobody knows Nobody](https://vintishgokool.blogspot.com/2026/12/nobody-knows-nobody.html)**  2026-12-27 19:51:16
 
-[Tchombo!](https://tchombo.blogspot.com/)  
-**[The Hidden Tax We All Pay](https://tchombo.blogspot.com/2026/12/the-hidden-tax-we-all-pay.html)**  2026-12-26 16:08:40
-
 [Kozelidir](http://kozelidir.blogspot.com/)  
 **[2026 Ti En Lane Ek Buku Evenman Inportan Pu Ptr](http://kozelidir.blogspot.com/2026/12/2026-ti-en-lane-ek-buku-evenman.html)**  2026-12-26 06:42:30
-
-[Invest & relocate to Mauritius. All you need to know, from the experts](https://relocationmauritius.wordpress.com)  
-**[Insurance premium tax in Mauritius: 5 per cent from 1 January 2027](https://relocationmauritius.wordpress.com/2026/12/24/insurance-premium-tax-mauritius-2027/)**  2026-12-24 05:00:00
 
 [Le Mauricien - Forum](https://www.lemauricien.com/category/opinions/forum/)  
 **[A Century of Sacrifice, A Legacy for the Future: Remembering Swami Shraddhanand](https://www.lemauricien.com/le-mauricien/a-century-of-sacrifice-a-legacy-for-the-future-remembering-swami-shraddhanand/726335/)**  2026-12-21 11:49:44
