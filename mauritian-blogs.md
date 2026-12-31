@@ -4,6 +4,9 @@ title: Mauritian blogs
 permalink: /mauritian-blogs/
 ---
 
+[Kozelidir](http://kozelidir.blogspot.com/)  
+**[Top 5 An 2026](http://kozelidir.blogspot.com/2026/12/top-5-2026.html)**  2026-12-31 07:12:06
+
 [Tchombo!](https://tchombo.blogspot.com/)  
 **[Stress : cessons de le faire payer aux autres](https://tchombo.blogspot.com/2026/12/stress-cessons-de-le-faire-payer-aux.html)**  2026-12-30 05:49:29
 
@@ -12,9 +15,6 @@ permalink: /mauritian-blogs/
 
 [No Title](https://vintishgokool.blogspot.com/)  
 **[Nobody knows Nobody](https://vintishgokool.blogspot.com/2026/12/nobody-knows-nobody.html)**  2026-12-27 19:51:16
-
-[Kozelidir](http://kozelidir.blogspot.com/)  
-**[2026 Ti En Lane Ek Buku Evenman Inportan Pu Ptr](http://kozelidir.blogspot.com/2026/12/2026-ti-en-lane-ek-buku-evenman.html)**  2026-12-26 06:42:30
 
 [Le Mauricien - Forum](https://www.lemauricien.com/category/opinions/forum/)  
 **[A Century of Sacrifice, A Legacy for the Future: Remembering Swami Shraddhanand](https://www.lemauricien.com/le-mauricien/a-century-of-sacrifice-a-legacy-for-the-future-remembering-swami-shraddhanand/726335/)**  2026-12-21 11:49:44
