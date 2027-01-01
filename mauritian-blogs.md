@@ -4,6 +4,9 @@ title: Mauritian blogs
 permalink: /mauritian-blogs/
 ---
 
+[David and Jennilyn](https://davidandjennilyn.com)  
+**[Comfort and Joy](https://davidandjennilyn.com/2026/12/31/comfort-and-joy/)**  2026-12-31 15:46:50
+
 [Kozelidir](http://kozelidir.blogspot.com/)  
 **[Top 5 An 2026](http://kozelidir.blogspot.com/2026/12/top-5-2026.html)**  2026-12-31 07:12:06
 
@@ -33,9 +36,6 @@ permalink: /mauritian-blogs/
 
 [Dr Zoom](https://zoomdr.blogspot.com/)  
 **[The Return of the Asian Centre: Reclaiming Centuries of Global Dominance](https://zoomdr.blogspot.com/2026/12/the-return-of-asian-centre-reclaiming.html)**  2026-12-13 18:12:31
-
-[David and Jennilyn](https://davidandjennilyn.com)  
-**[The Nutcracker Party](https://davidandjennilyn.com/2026/12/12/the-nutcracker-party/)**  2026-12-12 19:50:24
 
 [Mike Sinnott's World](https://msinnott.net)  
 **[MAYDAY Incident](https://msinnott.net/2026/12/12/maday-incident/)**  2026-12-12 05:31:44
