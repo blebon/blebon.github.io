@@ -4,6 +4,9 @@ title: Mauritian blogs
 permalink: /mauritian-blogs/
 ---
 
+[Cogito...](https://patil-hunma.blogspot.com/)  
+**[Does Power Corrupt or Does it Attract Corrupt People?](https://patil-hunma.blogspot.com/2022/06/does-power-corrupt-or-does-it-attract.html)**  2027-01-01 09:36:52
+
 [David and Jennilyn](https://davidandjennilyn.com)  
 **[Comfort and Joy](https://davidandjennilyn.com/2026/12/31/comfort-and-joy/)**  2026-12-31 15:46:50
 
