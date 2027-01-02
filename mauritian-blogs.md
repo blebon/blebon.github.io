@@ -5,7 +5,7 @@ permalink: /mauritian-blogs/
 ---
 
 [Tchombo!](https://tchombo.blogspot.com/)  
-**[No title](https://tchombo.blogspot.com/2027/01/melenchon-qui-profite-letiquette_01477613789.html)**  2027-01-02 05:07:21
+**[Mélenchon, Lisnard : à qui profitent les étiquettes ?](https://tchombo.blogspot.com/2027/01/melenchon-lisnard-qui-profitent-les.html)**  2027-01-02 06:32:32
 
 [David and Jennilyn](https://davidandjennilyn.com)  
 **[Our 2026 in Review](https://davidandjennilyn.com/2027/01/01/our-2026-in-review/)**  2027-01-01 15:54:36
