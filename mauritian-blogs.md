@@ -4,17 +4,17 @@ title: Mauritian blogs
 permalink: /mauritian-blogs/
 ---
 
+[Tchombo!](https://tchombo.blogspot.com/)  
+**[No title](https://tchombo.blogspot.com/2027/01/melenchon-qui-profite-letiquette_01477613789.html)**  2027-01-02 05:07:21
+
+[David and Jennilyn](https://davidandjennilyn.com)  
+**[Our 2026 in Review](https://davidandjennilyn.com/2027/01/01/our-2026-in-review/)**  2027-01-01 15:54:36
+
 [Cogito...](https://patil-hunma.blogspot.com/)  
 **[Does Power Corrupt or Does it Attract Corrupt People?](https://patil-hunma.blogspot.com/2022/06/does-power-corrupt-or-does-it-attract.html)**  2027-01-01 09:36:52
 
-[David and Jennilyn](https://davidandjennilyn.com)  
-**[Comfort and Joy](https://davidandjennilyn.com/2026/12/31/comfort-and-joy/)**  2026-12-31 15:46:50
-
 [Kozelidir](http://kozelidir.blogspot.com/)  
 **[Top 5 An 2026](http://kozelidir.blogspot.com/2026/12/top-5-2026.html)**  2026-12-31 07:12:06
-
-[Tchombo!](https://tchombo.blogspot.com/)  
-**[Stress : cessons de le faire payer aux autres](https://tchombo.blogspot.com/2026/12/stress-cessons-de-le-faire-payer-aux.html)**  2026-12-30 05:49:29
 
 [Invest & relocate to Mauritius. All you need to know, from the experts](https://relocationmauritius.wordpress.com)  
 **[The Registrar annual registration fee is due by 20 January](https://relocationmauritius.wordpress.com/2026/12/30/registrar-annual-registration-fee-mauritius-20-january/)**  2026-12-30 05:00:00
